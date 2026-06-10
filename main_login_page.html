@@ -3,23 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Main Login</title>
-    <link rel="stylesheet" href="main_styles.css">
+    <title>Food Sharing App - Login</title>
+    <link rel="stylesheet" href="shared_styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="login-container">
-        <h2>Select Login Type</h2>
-        <button onclick="window.location.href='login_page.html'">User Login</button>
-        <button onclick="window.location.href='admin_login_page.html'">Admin Login</button>
+    <div class="container">
+        <h2>Welcome</h2>
+        <p style="margin-bottom: 30px;">Please select your login type to continue.</p>
         
-        <div id="adminLogin" class="hidden">
-            <h2>Admin Login</h2>
-            <form id="adminLoginForm">
-                <input type="text" id="adminUsername" placeholder="Admin Username" required>
-                <input type="password" id="adminPassword" placeholder="Admin Password" required>
-                <button type="submit">Login</button>
-            </form>
-        </div>
+        <button id="userLoginBtn" class="primary-btn">User Login</button>
+        <button id="adminLoginBtn" class="secondary-btn" style="background: transparent; border: 1px solid white; margin-top: 15px;">Admin Login</button>
     </div>
     <script src="main_script.js"></script>
 </body>

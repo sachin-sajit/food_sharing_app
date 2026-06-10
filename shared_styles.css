@@ -1,0 +1,140 @@
+/* Shared Styles for Premium Glassmorphism */
+:root {
+  --primary-color: #ff6600;
+  --primary-hover: #e65c00;
+  --secondary-color: #ffcc00;
+  --background-overlay: rgba(0, 0, 0, 0.6); /* Slightly darker for better contrast */
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --text-color: #ffffff;
+  --input-bg: rgba(255, 255, 255, 0.2);
+  --input-border: rgba(255, 255, 255, 0.3);
+  --input-focus: rgba(255, 255, 255, 0.5);
+  --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+body {
+  font-family: 'Poppins', sans-serif; /* Modern font */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url('blurred_food_image.jpg') no-repeat center center/cover;
+  margin: 0;
+  overflow: hidden; /* Prevent scrollbars */
+}
+
+/* Glassmorphism Container */
+.container, .login-container {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px); /* The magic blur */
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  width: 90%;
+  max-width: 400px; /* Responsive max width */
+  text-align: center;
+  color: var(--text-color);
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  box-sizing: border-box; /* Crucial for padding */
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+input:focus {
+  outline: none;
+  background: var(--input-focus);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 10px rgba(255, 102, 0, 0.3);
+}
+
+button {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+p {
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.error-message {
+  color: #ff4d4d;
+  font-size: 0.8em;
+  margin-top: 5px;
+  display: none; /* Hidden by default */
+  text-align: left;
+}
+
+.hidden {
+    display: none;
+}

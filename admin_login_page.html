@@ -1,22 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Login</title>
-    <link rel="stylesheet" href="admin_styles.css">
+    <link rel="stylesheet" href="shared_styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <div class="login-container">
+    <div class="container">
         <h2>Admin Login</h2>
-        <form id="adminLoginForm">
-            <input type="text" id="adminUsername" placeholder="Admin Username" required>
-            <input type="password" id="adminPassword" placeholder="Admin Password" required>
-            <button type="submit">Login</button>
+        <form id="adminLoginForm" novalidate>
+            <div class="input-group">
+                <label for="adminUsername">Username</label>
+                <input type="text" id="adminUsername" placeholder="Admin Username" required autocomplete="username">
+                <div id="usernameError" class="error-message">Please enter a valid username.</div>
+            </div>
+
+            <div class="input-group">
+                <label for="adminPassword">Password</label>
+                <input type="password" id="adminPassword" placeholder="Admin Password" required
+                    autocomplete="current-password">
+                <div id="passwordError" class="error-message">Password cannot be empty.</div>
+            </div>
+
+            <button type="submit" id="adminLoginBtn">Login</button>
+
+            <p>
+                <a href="main_login_page.html" style="font-size: 0.9em; opacity: 0.8;">Back to Main</a>
+            </p>
         </form>
-        <p><a href="main_login_page.html">Back to Main Login</a></p>
     </div>
-    
     <script src="admin_script.js"></script>
 </body>
+
 </html>

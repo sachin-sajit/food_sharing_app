@@ -1,27 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>User Login</title>
+    <link rel="stylesheet" href="shared_styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <div class="container">
-        <form id="loginForm">
-            <h2>User Login</h2>
+        <h2>User Login</h2>
+        <form id="loginForm" novalidate>
             <div class="input-group">
-                <label for="username">Username</label>
-                <input type="text" id="username" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required autocomplete="email">
+                <div id="emailError" class="error-message">Please enter a valid email address.</div>
             </div>
+
             <div class="input-group">
-                <label for="password">Password </label>
-                <input type="password" id="password" required>
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required
+                    autocomplete="current-password">
+                <div id="passwordError" class="error-message">Password must be at least 6 characters.</div>
             </div>
-            <button type="submit">Login</button>
-            <p>Not a user? <a href="#" id="signupLink">Sign Up</a></p>
+
+            <button type="submit" id="loginBtn">Login</button>
+
+            <p style="margin-top: 15px;">
+                Don't have an account? <a href="signup_page.html">Sign Up</a>
+            </p>
+            <p>
+                <a href="main_login_page.html" style="font-size: 0.9em; opacity: 0.8;">Back to Main</a>
+            </p>
         </form>
     </div>
     <script src="script.js"></script>
 </body>
+
 </html>
